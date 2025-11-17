@@ -27,9 +27,3 @@ subprojects {
 task clean(type: Delete) {
     delete rootProject.buildDir
 }
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin git@github.com:hariomasthana92/Flutter-Project.git
-git push -u origin main
